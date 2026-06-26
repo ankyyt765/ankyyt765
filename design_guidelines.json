@@ -1,0 +1,117 @@
+{
+  "app_name": "FastTrack",
+  "personality": "5 Brutalist Mobile",
+  "personality_one_liner": "A stark, utilitarian industrial tool built for factory floors, prioritizing high contrast, large numeric displays, and operational clarity over warmth.",
+  "color": {
+    "surface": "#FFFFFF", 
+    "onSurface": "#09090B",
+    "surfaceSecondary": "#F4F4F5", 
+    "onSurfaceSecondary": "#18181B",
+    "surfaceTertiary": "#E4E4E7", 
+    "onSurfaceTertiary": "#27272A",
+    "surfaceInverse": "#09090B", 
+    "onSurfaceInverse": "#FFFFFF",
+    "brand": "#EA580C",
+    "brandPrimary": "#EA580C", 
+    "onBrandPrimary": "#FFFFFF",
+    "brandSecondary": "#C2410C", 
+    "onBrandSecondary": "#FFFFFF",
+    "brandTertiary": "#FFEDD5", 
+    "onBrandTertiary": "#9A3412",
+    "success": "#16A34A", 
+    "onSuccess": "#FFFFFF",
+    "warning": "#EAB308", 
+    "onWarning": "#422006",
+    "error": "#DC2626", 
+    "onError": "#FFFFFF",
+    "info": "#52525B", 
+    "onInfo": "#FFFFFF",
+    "border": "#D4D4D8", 
+    "borderStrong": "#09090B", 
+    "divider": "#E4E4E7"
+  },
+  "typography": {
+    "displayFontFamily": "Archivo",
+    "textFontFamily": "IBM Plex Mono",
+    "scale": { "sm": 12, "base": 14, "lg": 16, "xl": 20, "2xl": 24 }
+  },
+  "spacing": { 
+    "rule": "Rigid grids, hard alignment, exposed structure. Use borders structurally instead of soft cards. Intentional whitespace imbalance.", 
+    "xs": 4, "sm": 8, "md": 12, "lg": 16, "xl": 24, "2xl": 32, "3xl": 48 
+  },
+  "radius_tokens": { "sm": 0, "md": 0, "lg": 0, "pill": 0 },
+  "shadow_tier": "0",
+  "navigation": "bottom_tabs",
+  "icon_set": "Phosphor",
+  "glassmorphism": {
+    "enabled": "false",
+    "do's": [],
+    "dont's": ["Do not use blur or glass effects. Brutalist strictly uses solid, stark colors and borders."]
+  },
+  "platform_libraries": {
+    "glass": {
+      "ios": "solid surfaceSecondary",
+      "android": "solid surfaceSecondary",
+      "low_end_android_fallback": "solid surfaceSecondary"
+    },
+    "image": "expo-image",
+    "blur": "expo-blur",
+    "bottom_sheet": "@gorhom/bottom-sheet",
+    "animation": "react-native-reanimated",
+    "gesture": "react-native-gesture-handler"
+  },
+  "screens": [
+    { 
+      "name": "Login", 
+      "purpose": "Secure entry to the factory system.", 
+      "states": { "loading": "Centered mechanical spinner.", "empty": "N/A", "error": "Red aggressive border and bold text warning." }, 
+      "layout": "Centered stark login form. No floating labels. 2pt `borderStrong` on focused inputs. Thick borders around standard inputs. Bottom fixed primary CTA."
+    },
+    { 
+      "name": "Worker Home (Batch List)", 
+      "purpose": "A scrollable list of active production batches for floor workers.", 
+      "states": { "loading": "Mono-font skeleton loader.", "empty": "Icon of a clipboard + 'No active batches' + Primary CTA to Create.", "error": "Clear network error message with a hard-edged Retry button." }, 
+      "layout": "Header with title and profile. List items are edge-to-edge with thick bottom dividers. Each item shows mono-font LOT NUMBER, material, and a solid status pill (e.g., 'Raw Material' in brandTertiary). A floating action button (FAB) or sticky bottom CTA to create a new batch."
+    },
+    { 
+      "name": "Batch Detail", 
+      "purpose": "Detailed timeline of a specific batch's manufacturing journey.", 
+      "states": { "loading": "Skeleton timeline.", "empty": "N/A", "error": "Retry connection." }, 
+      "layout": "Hero section: Stark typography for Lot Number, Material, and Quantity. Body: A vertical timeline (left-aligned stark line, square nodes). Past stages are green/dark, current is industrial orange, future are empty/bordered squares. Action button pinned to bottom to 'Update Stage'."
+    },
+    { 
+      "name": "Create Batch Form", 
+      "purpose": "Quick, thumb-friendly input for new production batches.", 
+      "states": { "loading": "Validating form...", "empty": "N/A", "error": "Validation errors on inputs." }, 
+      "layout": "Single column grid. Inputs stacked with heavy labels. Mono-font for numeric inputs. Sticky CTA at the bottom inside KeyboardAvoidingView."
+    },
+    { 
+      "name": "Admin Dashboard", 
+      "purpose": "Real-time, high-level metrics of the shop floor.", 
+      "states": { "loading": "Loading metrics...", "empty": "No data for today.", "error": "WS connection lost - reconnecting..." }, 
+      "layout": "Top half: 2-column grid of stark metric cards (Total, In Progress, Blocked) using `IBM Plex Mono` oversized counters and hard 2pt borders. Bottom half: Real-time scrolling feed of recent updates with 'Live' pulsing indicator."
+    }
+  ],
+  "haptics": {
+    "login_submit": "impactMedium",
+    "batch_item_press": "selection",
+    "update_stage": "impactHeavy",
+    "create_batch_submit": "notificationSuccess",
+    "tab_change": "selection"
+  },
+  "images": {
+    "hero_factory": { "url": "https://images.pexels.com/photos/236709/pexels-photo-236709.jpeg", "dark": "https://images.pexels.com/photos/236709/pexels-photo-236709.jpeg", "alt": "Empty industrial warehouse with heavy steel structures" },
+    "fasteners_closeup": { "url": "https://images.pexels.com/photos/30496227/pexels-photo-30496227.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940", "dark": "https://images.pexels.com/photos/30496227/pexels-photo-30496227.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940", "alt": "Detailed macro shot of steel hex bolts" },
+    "empty_state": { "url": "https://images.pexels.com/photos/17373000/pexels-photo-17373000.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940", "dark": "https://images.pexels.com/photos/17373000/pexels-photo-17373000.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940", "alt": "Three steel bolts on a stark yellow background" }
+  },
+  "instructions_to_main_agent": [
+    "Strictly follow the Brutalist Mobile Light design personality. No rounded corners (radius: 0), no shadows, no glassmorphism.",
+    "Use 2pt `borderStrong` for structural framing, selected inputs, and high-priority metrics.",
+    "Rely heavily on typography for hierarchy. Use Archivo for primary headings and UI, and IBM Plex Mono for all data: LOT numbers, counters, sizes, quantities, and real-time metrics.",
+    "For the Admin Dashboard, emphasize the 'live' aspect. The metrics should be oversized in Mono font. Add a small 'Live' badge (e.g., green dot + text) that feels like a machine status light.",
+    "On the Worker Home, list items should feel like a punch-card or log: edge-to-edge, thick borders, with a solid status block.",
+    "Ensure the CTA on forms (Create Batch, Login) and actions (Update Stage) are sticky at the bottom, above the safe area, allowing content to scroll behind. Use a solid background since glassmorphism is disabled.",
+    "Use the industrial orange (#EA580C) sparingly—only as an aggressive signal color for primary actions, the current timeline stage, or warnings.",
+    "Implement haptics to reinforce the mechanical, direct, and utilitarian feel of the app."
+  ]
+}
