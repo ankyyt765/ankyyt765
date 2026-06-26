@@ -1,0 +1,111 @@
+{
+  "theme": "Dark",
+  "archetype": "Swiss & High-Contrast / Performance Pro Fusion",
+  "design_philosophy": "Industrial luxury. The website should feel premium, engineered, trustworthy, and globally export-ready. Use sharp typographic contrast, metal textures, blueprint/technical drawing motifs, and monospace accents.",
+  "colors": {
+    "background": "#050505",
+    "surface": "#121212",
+    "surface_glass": "rgba(5,5,5,0.7)",
+    "primary": "#FF4D00",
+    "primary_hover": "#E64500",
+    "text_main": "#F3F4F6",
+    "text_muted": "#9CA3AF",
+    "border": "#262626",
+    "accent_mono": "#8B949E"
+  },
+  "typography": {
+    "headings": "Cabinet Grotesk",
+    "body": "IBM Plex Sans",
+    "monospace": "JetBrains Mono",
+    "scale": {
+      "h1": "text-5xl md:text-6xl tracking-tighter uppercase font-black",
+      "h2": "text-3xl md:text-4xl tracking-tight font-bold",
+      "h3": "text-xl md:text-2xl font-semibold",
+      "body": "text-base leading-relaxed",
+      "mono_labels": "text-xs uppercase tracking-[0.2em] font-mono text-muted"
+    }
+  },
+  "layout_and_spacing": {
+    "philosophy": "Generous Spacing Philosophy with 1px fine industrial lines.",
+    "section_padding": "py-24 md:py-32",
+    "container": "container mx-auto px-4 md:px-8",
+    "grid_mode_marketing": "Bento Grid Mode A (Tetris Grid) with gap-8 to gap-12",
+    "grid_mode_dashboard": "Bento Grid Mode B (Control Room) with gap-6"
+  },
+  "surfaces_and_borders": {
+    "header": "Crystal Glassmorphism (bg-black/60 backdrop-blur-2xl border-b border-white/10). Sticky top-0 z-50.",
+    "cards": "Grid Borders strategy (border-collapse). Flat surfaces with 1px solid border (border-white/10). Use rounded-none for strict brutalist industrial feel.",
+    "buttons": "Square edges (rounded-none), high contrast. Primary: bg-[#FF4D00] text-white hover:bg-white hover:text-black transition-colors. Ghost: border border-white/20 hover:bg-white/5 transition-colors."
+  },
+  "motion_and_interactions": {
+    "hover": "High contrast shifts, explicit text color setting on hover.",
+    "animations": "Subtle micro-interactions, smooth opacity fades.",
+    "scroll": "MANDATORY: use Lenis for smooth scroll (momentum scrolling) for premium feel."
+  },
+  "icons": {
+    "library": "@phosphor-icons/react",
+    "weight": "regular or duotone",
+    "installation": "yarn add @phosphor-icons/react"
+  },
+  "media": {
+    "hero_background": {
+      "url": "https://images.pexels.com/photos/28752153/pexels-photo-28752153.jpeg",
+      "description": "Macro shot of machined metal components. Use as hero background with bg-black/50 overlay."
+    },
+    "factory_interior": {
+      "url": "https://images.pexels.com/photos/236709/pexels-photo-236709.jpeg",
+      "description": "Wide view of empty industrial warehouse with cranes. Use in About/Capabilities."
+    },
+    "brass_components": {
+      "url": "https://images.pexels.com/photos/14593018/pexels-photo-14593018.jpeg",
+      "description": "Detailed close-up of brass screws. Showcase for brass material capabilities."
+    },
+    "metal_flanges": {
+      "url": "https://images.unsplash.com/photo-1548683726-203119be6a39",
+      "description": "Large group of metal flanges. Product catalog banner or feature."
+    },
+    "silver_screws": {
+      "url": "https://images.unsplash.com/photo-1614424428282-b2b1e72c6a4e",
+      "description": "Silver screws. Product imagery."
+    }
+  },
+  "component_instructions": {
+    "general": "ALWAYS use pure HTML + Tailwind CSS for marketing layouts. NEVER use card components for creative layouts. Use Shadcn for Admin Dashboard and Complex Forms (Quote Request).",
+    "forms": "Use Shadcn Input, Select, Textarea but heavily customized: sharp corners (rounded-none), dark backgrounds (bg-white/5), white text.",
+    "marquee": "Use react-fast-marquee. Apply 'Kinetic Texture' with massive outline text 'GLOBAL FASTENERS SOLUTION' or an 'Editorial Ribbon' with monospace font."
+  },
+  "pages": {
+    "home": "Full screen hero image with heavy dark overlay. Kinetic text. Sections: About, Capabilities (Bento grid), Industries Served, Request Quote CTA.",
+    "catalog": "Product listing with sidebar filters. Images from media section. Clean, grid-based layout.",
+    "product_detail": "Focus on technical specs. Use Monospace fonts for dimensions/materials. Big 'Request Quote' CTA.",
+    "quote_request": "Multi-step or single comprehensive form using Shadcn. Dark, sharp inputs.",
+    "admin": "Dashboard using Control Room grid. Data tables for products and quotes. Dense, technical layout."
+  },
+  "testing": {
+    "attributes": "All interactive elements MUST include data-testid attribute in kebab-case format (e.g. data-testid=\"submit-quote-button\")."
+  },
+  "content_data": {
+    "brand_name": "Global Fasteners Solution",
+    "contact": {
+      "address": "Plot No 11A Industrial Area Hisar Road, Rohtak-124001 Haryana India",
+      "email": "EXPORT@GLOBALFASTENERSSOLUTION.COM",
+      "phone": "+91-9306436094"
+    },
+    "about": {
+      "established": "2019",
+      "certification": "ISO 9001:2015"
+    },
+    "products": [
+      "Dowel Pins", "Clevis Pins", "Socket Head Cap Screws", "Shoulder Bolts", "T-Nuts DIN 508", "Custom Specials made per Drawing", "SS Fasteners", "Brass Components", "Machine Washers"
+    ],
+    "industries_served": [
+      "Automotive", "Defense & Aerospace", "Marine", "Construction"
+    ],
+    "manufacturing_capabilities": [
+      "Turning", "Forging", "Cold Forming", "Surface Finishes: Zinc Plating, Phosphating, Dacro Coating"
+    ],
+    "materials": [
+      "Carbon Steel", "Stainless Steel", "Brass", "Aluminum", "Monel", "Inconel", "Duplex"
+    ]
+  }
+}
